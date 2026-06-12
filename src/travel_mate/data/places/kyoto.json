@@ -1,0 +1,120 @@
+{
+  "city": "kyoto",
+  "places": [
+    {
+      "id": "kyoto_nishiki_market",
+      "city": "kyoto",
+      "name": "Nishiki Market",
+      "category": "food",
+      "interests": ["food", "culture"],
+      "latitude": 35.005,
+      "longitude": 135.7649,
+      "areaTag": "kawaramachi",
+      "recommendedStayMinutes": 75,
+      "openingHours": {
+        "monday": {"open": "10:00", "close": "18:00"},
+        "tuesday": {"open": "10:00", "close": "18:00"},
+        "wednesday": {"open": "10:00", "close": "18:00"},
+        "thursday": {"open": "10:00", "close": "18:00"},
+        "friday": {"open": "10:00", "close": "18:00"},
+        "saturday": {"open": "10:00", "close": "18:00"},
+        "sunday": {"open": "10:00", "close": "18:00"}
+      },
+      "closedDays": [],
+      "priority": 15,
+      "notes": "MVP curated seed placeholder for Kyoto food planning."
+    },
+    {
+      "id": "kyoto_teramachi_street",
+      "city": "kyoto",
+      "name": "Teramachi Street",
+      "category": "shopping",
+      "interests": ["shopping", "culture"],
+      "latitude": 35.0057,
+      "longitude": 135.7677,
+      "areaTag": "kawaramachi",
+      "recommendedStayMinutes": 80,
+      "openingHours": {
+        "monday": {"open": "11:00", "close": "20:00"},
+        "tuesday": {"open": "11:00", "close": "20:00"},
+        "wednesday": {"open": "11:00", "close": "20:00"},
+        "thursday": {"open": "11:00", "close": "20:00"},
+        "friday": {"open": "11:00", "close": "20:00"},
+        "saturday": {"open": "11:00", "close": "20:00"},
+        "sunday": {"open": "11:00", "close": "20:00"}
+      },
+      "closedDays": [],
+      "priority": 30,
+      "notes": "MVP curated seed placeholder for compact shopping routes."
+    },
+    {
+      "id": "kyoto_railway_museum",
+      "city": "kyoto",
+      "name": "Kyoto Railway Museum",
+      "category": "culture",
+      "interests": ["culture"],
+      "latitude": 34.9875,
+      "longitude": 135.7424,
+      "areaTag": "umekoji",
+      "recommendedStayMinutes": 105,
+      "openingHours": {
+        "monday": {"open": "10:00", "close": "17:00"},
+        "tuesday": {"open": "10:00", "close": "17:00"},
+        "wednesday": {"open": "10:00", "close": "17:00"},
+        "thursday": {"open": "10:00", "close": "17:00"},
+        "friday": {"open": "10:00", "close": "17:00"},
+        "saturday": {"open": "10:00", "close": "17:00"},
+        "sunday": {"open": "10:00", "close": "17:00"}
+      },
+      "closedDays": ["wednesday"],
+      "priority": 45,
+      "notes": "MVP curated seed placeholder with a closed-day example."
+    },
+    {
+      "id": "kyoto_kiyomizu_dera",
+      "city": "kyoto",
+      "name": "Kiyomizu-dera",
+      "category": "landmark",
+      "interests": ["landmark", "culture"],
+      "latitude": 34.9949,
+      "longitude": 135.785,
+      "areaTag": "higashiyama",
+      "recommendedStayMinutes": 105,
+      "openingHours": {
+        "monday": {"open": "08:00", "close": "18:00"},
+        "tuesday": {"open": "08:00", "close": "18:00"},
+        "wednesday": {"open": "08:00", "close": "18:00"},
+        "thursday": {"open": "08:00", "close": "18:00"},
+        "friday": {"open": "08:00", "close": "18:00"},
+        "saturday": {"open": "08:00", "close": "18:00"},
+        "sunday": {"open": "08:00", "close": "18:00"}
+      },
+      "closedDays": [],
+      "priority": 10,
+      "notes": "MVP curated seed placeholder for landmark-heavy itineraries."
+    },
+    {
+      "id": "kyoto_arashiyama_bamboo_grove",
+      "city": "kyoto",
+      "name": "Arashiyama Bamboo Grove",
+      "category": "nature",
+      "interests": ["nature", "landmark"],
+      "latitude": 35.017,
+      "longitude": 135.671,
+      "areaTag": "arashiyama",
+      "recommendedStayMinutes": 75,
+      "openingHours": {
+        "monday": {"open": "08:00", "close": "18:00"},
+        "tuesday": {"open": "08:00", "close": "18:00"},
+        "wednesday": {"open": "08:00", "close": "18:00"},
+        "thursday": {"open": "08:00", "close": "18:00"},
+        "friday": {"open": "08:00", "close": "18:00"},
+        "saturday": {"open": "08:00", "close": "18:00"},
+        "sunday": {"open": "08:00", "close": "18:00"}
+      },
+      "closedDays": [],
+      "priority": 20,
+      "notes": "MVP curated seed placeholder for nature-oriented plans."
+    }
+  ]
+}

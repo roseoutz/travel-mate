@@ -1,0 +1,36 @@
+name: travel-mate
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: travel-mate-api
+    environment:
+      KEYCLOAK_ISSUER: http://localhost:8080/realms/travel-mate
+      KEYCLOAK_JWKS_URL: http://keycloak:8080/realms/travel-mate/protocol/openid-connect/certs
+      KEYCLOAK_CLIENT_ID: travel-mate-api
+      KEYCLOAK_REQUIRED_SCOPES: itinerary:generate
+    ports:
+      - "8000:8000"
+    depends_on:
+      - keycloak
+
+  keycloak:
+    image: ${KEYCLOAK_IMAGE:-quay.io/keycloak/keycloak:latest}
+    container_name: travel-mate-keycloak
+    command:
+      - start-dev
+      - --import-realm
+      - --hostname-strict=false
+    environment:
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+      KC_HTTP_ENABLED: "true"
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./docker/keycloak:/opt/keycloak/data/import:ro
+
