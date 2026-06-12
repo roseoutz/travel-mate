@@ -3,55 +3,60 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "pythonproject"
-dynamic = ["version"]
-description = ''
+name = "travel-mate"
+version = "0.1.0"
+description = "Japan travel itinerary generation API MVP"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.12"
 license = "MIT"
-keywords = []
+keywords = ["travel", "itinerary", "fastapi", "keycloak"]
 authors = [
   { name = "donggyukim", email = "zeedoutladzz@gmail.com" },
 ]
 classifiers = [
-  "Development Status :: 4 - Beta",
+  "Development Status :: 3 - Alpha",
   "Programming Language :: Python",
-  "Programming Language :: Python :: 3.8",
-  "Programming Language :: Python :: 3.9",
-  "Programming Language :: Python :: 3.10",
-  "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: Implementation :: CPython",
-  "Programming Language :: Python :: Implementation :: PyPy",
 ]
-dependencies = []
+dependencies = [
+  "fastapi>=0.115.0",
+  "httpx>=0.28.0",
+  "pydantic>=2.10.0",
+  "pydantic-settings>=2.7.0",
+  "pyjwt[crypto]>=2.10.0",
+  "uvicorn[standard]>=0.32.0",
+]
 
 [project.urls]
-Documentation = "https://github.com/donggyukim/pythonproject#readme"
-Issues = "https://github.com/donggyukim/pythonproject/issues"
-Source = "https://github.com/donggyukim/pythonproject"
+Documentation = "https://github.com/donggyukim/travel-mate#readme"
+Issues = "https://github.com/donggyukim/travel-mate/issues"
+Source = "https://github.com/donggyukim/travel-mate"
 
-[tool.hatch.version]
-path = "src/pythonproject/__about__.py"
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
 
 [tool.hatch.envs.types]
 extra-dependencies = [
   "mypy>=1.0.0",
 ]
 [tool.hatch.envs.types.scripts]
-check = "mypy --install-types --non-interactive {args:src/pythonproject tests}"
+check = "mypy --install-types --non-interactive {args:src/travel_mate tests}"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
 
 [tool.coverage.run]
-source_pkgs = ["pythonproject", "tests"]
+source_pkgs = ["travel_mate", "tests"]
 branch = true
 parallel = true
-omit = [
-  "src/pythonproject/__about__.py",
-]
 
 [tool.coverage.paths]
-pythonproject = ["src/pythonproject", "*/pythonproject/src/pythonproject"]
-tests = ["tests", "*/pythonproject/tests"]
+travel_mate = ["src/travel_mate", "*/travel-mate/src/travel_mate"]
+tests = ["tests", "*/travel-mate/tests"]
 
 [tool.coverage.report]
 exclude_lines = [

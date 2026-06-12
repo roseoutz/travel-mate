@@ -1,0 +1,94 @@
+{
+  "cityAreaMinutes": {
+    "tokyo": {
+      "shibuya": {
+        "harajuku": 12,
+        "asakusa": 38,
+        "ueno": 34
+      },
+      "harajuku": {
+        "shibuya": 12,
+        "asakusa": 40,
+        "ueno": 36
+      },
+      "asakusa": {
+        "shibuya": 38,
+        "harajuku": 40,
+        "ueno": 16
+      },
+      "ueno": {
+        "shibuya": 34,
+        "harajuku": 36,
+        "asakusa": 16
+      }
+    },
+    "osaka": {
+      "namba": {
+        "shinsaibashi": 10,
+        "chuo": 18,
+        "osaka_castle": 24,
+        "nakanoshima": 20
+      },
+      "shinsaibashi": {
+        "namba": 10,
+        "chuo": 16,
+        "osaka_castle": 23,
+        "nakanoshima": 18
+      },
+      "chuo": {
+        "namba": 18,
+        "shinsaibashi": 16,
+        "osaka_castle": 12,
+        "nakanoshima": 15
+      },
+      "osaka_castle": {
+        "namba": 24,
+        "shinsaibashi": 23,
+        "chuo": 12,
+        "nakanoshima": 18
+      },
+      "nakanoshima": {
+        "namba": 20,
+        "shinsaibashi": 18,
+        "chuo": 15,
+        "osaka_castle": 18
+      }
+    },
+    "kyoto": {
+      "kawaramachi": {
+        "umekoji": 22,
+        "higashiyama": 18,
+        "arashiyama": 42
+      },
+      "umekoji": {
+        "kawaramachi": 22,
+        "higashiyama": 28,
+        "arashiyama": 36
+      },
+      "higashiyama": {
+        "kawaramachi": 18,
+        "umekoji": 28,
+        "arashiyama": 45
+      },
+      "arashiyama": {
+        "kawaramachi": 42,
+        "umekoji": 36,
+        "higashiyama": 45
+      }
+    }
+  },
+  "interCityMinutes": {
+    "tokyo": {
+      "osaka": 180,
+      "kyoto": 160
+    },
+    "osaka": {
+      "tokyo": 180,
+      "kyoto": 45
+    },
+    "kyoto": {
+      "tokyo": 160,
+      "osaka": 45
+    }
+  }
+}
